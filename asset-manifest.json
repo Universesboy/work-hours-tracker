@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/work-hours-tracker/static/css/main.b05fb8cb.css",
-    "main.js": "/work-hours-tracker/static/js/main.8a899023.js",
+    "main.css": "/work-hours-tracker/static/css/main.3e9fa2b9.css",
+    "main.js": "/work-hours-tracker/static/js/main.6d118432.js",
     "index.html": "/work-hours-tracker/index.html",
-    "main.b05fb8cb.css.map": "/work-hours-tracker/static/css/main.b05fb8cb.css.map",
-    "main.8a899023.js.map": "/work-hours-tracker/static/js/main.8a899023.js.map"
+    "main.3e9fa2b9.css.map": "/work-hours-tracker/static/css/main.3e9fa2b9.css.map",
+    "main.6d118432.js.map": "/work-hours-tracker/static/js/main.6d118432.js.map"
   },
   "entrypoints": [
-    "static/css/main.b05fb8cb.css",
-    "static/js/main.8a899023.js"
+    "static/css/main.3e9fa2b9.css",
+    "static/js/main.6d118432.js"
   ]
 }
